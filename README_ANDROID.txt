@@ -1,0 +1,1 @@
+Paquete PWA BVF con manifest, service worker e iconos.
